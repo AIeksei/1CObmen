@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0e5f1974-31b3-41e7-956f-963138215e05">
+  <producedTypes>
+    <objectType typeId="4a92b027-4fdf-4cd1-b12e-bd27724f4cba" valueTypeId="c8096139-6703-444f-a9a1-a5829fbe42a9"/>
+    <managerType typeId="a2fd2c1b-f528-4122-a4f7-4ff5ac7f251c" valueTypeId="ebf96031-a6af-4514-8807-b6a5f9b3d0e0"/>
+  </producedTypes>
+  <name>ОбменССайтом</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен с сайтом</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ОбменССайтом.Form.Форма</defaultForm>
+  <forms uuid="da52e022-5a11-4199-ba52-88d39006c98d">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>
